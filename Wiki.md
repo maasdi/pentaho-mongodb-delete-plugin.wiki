@@ -1,3 +1,5 @@
+# Pentaho MongoDB Delete Plugin
+
 The Kettle Plugin to provides kettle steps for delete document inside a Mongo DB collection.
 
 Building
