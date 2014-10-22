@@ -30,7 +30,7 @@ The Delete query tab enables you to define your criteria of document you want to
 
 You can define your delete criteria in two different ways :
 
-1. Build delete criteria base on available data from previous steps.
+**Build delete criteria base on available data from previous steps**
 
 | Option | Definition |
 | ------ | :--------- |
@@ -40,7 +40,7 @@ You can define your delete criteria in two different ways :
 | Incoming field 1 | Field name will be use as value to compare |
 | Incoming field 2 | The second field name, this is field need for comparator with two argument. In this case BETWEEN |
 
-2. Use JSON Query expression
+**Use JSON Query expression**
 
 | Option | Definition |
 | ------ | :--------- |
