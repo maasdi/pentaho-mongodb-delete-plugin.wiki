@@ -1,6 +1,7 @@
 The **MongoDB Delete** transformation step enables you to delete documents inside MongoDB collection. For additional information about MongoDB, see the MongoDB documentation.
 
-###### Configure connection tab
+Configure connection tab
+-------------------------------
 
 The Configure connection tab enables you to specify the database and collection to query.
 
@@ -16,7 +17,8 @@ The Configure connection tab enables you to specify the database and collection 
 | Connection timeout | Designates how long to wait for a connection to a database (in milliseconds) before terminating the connection attempt. Leave blank to never terminate the connection. |
 | Socket timeout | Designates how long to wait for a write operation (in milliseconds) before terminating the operation. Leave blank to never terminate the operation. |
 
-###### Delete options tab
+Delete options tab
+-------------------
 The Delete Options tab enables you to specify which database and collection you want to retrieve information from. You can also indicate the read preferences and tag sets in this tab
 
 | Option | Definition |
@@ -25,7 +27,8 @@ The Delete Options tab enables you to specify which database and collection you 
 | Collection | Name of the collection to retrieve data from. Click Get collections to populate the drop-down menu with a list of collections within the database. |
 | Read preference | Indicates which node to read first—Primary, Primary preferred, Secondary, Secondary preferred, or Nearest. |
 
-###### Delete query tab
+Delete query tab
+------------------
 The Delete query tab enables you to define your criteria of document you want to delete.
 
 You can define your delete criteria in two different ways :
