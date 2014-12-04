@@ -10,7 +10,7 @@ Let's create customer data from mongodb console:
     db.customer.insert({first_name:"OWENS", last_name:"CARMEN", phone: "272234298332", email:"owens.carmen@gmail.com", gender: "F"})
     db.customer.insert({first_name:"HANNON", last_name:"SETH", phone: "864392582257", email:"hannon.seth@gmail.com", gender: "F"})
 
-In mongodb to delete all records inside costumer collection, the command:
+In mongodb to delete all records inside customer collection, the command:
 
     use mongodbdelete
     db.customer.remove()
