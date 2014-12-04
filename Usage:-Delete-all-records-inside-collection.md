@@ -31,5 +31,5 @@ Step 3: Configure query
 
 To delete all records query use here is **{}** or you can just leave query empty, the result will be the same
 
-### Resource
+### Resources
 Sample Transformation : [delete-all.ktr](https://raw.githubusercontent.com/maasdi/pentaho-mongodb-delete-plugin/master/src/main/resources/sample/delete-all.ktr)
