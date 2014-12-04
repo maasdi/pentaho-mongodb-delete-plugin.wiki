@@ -23,7 +23,7 @@ To do that, you can write query:
 
 ![](https://raw.githubusercontent.com/maasdi/pentaho-mongodb-delete-plugin/master/src/main/resources/doc/7.png)
 
-The **?{firstname}** and **?{lastname}** will replace by value during execution.
+The **?{firstname}** and **?{lastname}** will replace by value of respective column during execution.
 
 ### Resources
 Sample Transformation : [delete-by-json-query-exec-each-row.ktr](https://raw.githubusercontent.com/maasdi/pentaho-mongodb-delete-plugin/master/src/main/resources/sample/delete-by-json-query-exec-each-row.ktr) 
